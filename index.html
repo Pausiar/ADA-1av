@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudio ADA - Examen Fitxers</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+
+<header>
+  <h1>📘 ADA · Repaso Examen</h1>
+  <p class="subtitle">Gestió de Fitxers · Streams · Serialització · RandomAccessFile · JSON / XML (Jackson)</p>
+  <nav>
+    <button class="tab-btn active" data-tab="test">📝 Tipo Test</button>
+    <button class="tab-btn" data-tab="practica">💻 Ejercicios Prácticos</button>
+    <button class="tab-btn" data-tab="resumen">📚 Resumen del temario</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- =================== TEST =================== -->
+<section id="test" class="tab active">
+  <div class="bar">
+    <button id="start-quiz" class="btn primary">Empezar test</button>
+    <button id="shuffle-quiz" class="btn">🔀 Mezclar preguntas</button>
+    <span id="score" class="score"></span>
+  </div>
+  <div id="quiz-container"></div>
+</section>
+
+<!-- =================== PRÁCTICAS =================== -->
+<section id="practica" class="tab">
+  <p class="hint">Ejercicios basados en las preguntas del examen anterior. Pulsa <b>Ver solución</b> para desplegar el código.</p>
+  <div id="exercises"></div>
+</section>
+
+<!-- =================== RESUMEN =================== -->
+<section id="resumen" class="tab">
+  <div id="summary"></div>
+</section>
+
+</main>
+
+<footer>
+  <small>ADA 1av · Material de estudio · Generado para GitHub Pages</small>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-java.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
